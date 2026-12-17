@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --color-primary-accent: #f59e0b;
+    --color-brand-mid: #14b8a6;
+    --color-light-accent: #ccfbf1;
+    --color-danger-alert: #e11d48;
+    --color-danger-light: #fb7185;
+}
+
+:root {
+    --primary-accent: #f59e0b;
+    --brand-mid: #14b8a6;
+    --light-accent: #ccfbf1;
+    --danger-alert: #e11d48;
+    --danger-light: #fb7185;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+    }
+
+    body {
+        margin: 0;
+    }
+
+    button,
+    a,
+    select {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+@layer components {
+    .bg-primary-accent {
+        background-color: var(--primary-accent) !important;
+    }
+
+    .text-primary-accent {
+        color: var(--primary-accent) !important;
+    }
+
+    .border-primary-accent {
+        border-color: var(--primary-accent) !important;
+    }
+
+    .bg-brand-mid {
+        background-color: var(--brand-mid) !important;
+    }
+
+    .text-brand-mid {
+        color: var(--brand-mid) !important;
+    }
+
+    .border-brand-mid {
+        border-color: var(--brand-mid) !important;
+    }
+
+    .bg-light-accent {
+        background-color: var(--light-accent) !important;
+    }
+
+    .text-light-accent {
+        color: var(--light-accent) !important;
+    }
+
+    .border-light-accent {
+        border-color: var(--light-accent) !important;
+    }
+
+    .bg-danger-alert {
+        background-color: var(--danger-alert) !important;
+    }
+
+    .text-danger-alert {
+        color: var(--danger-alert) !important;
+    }
+
+    .btn-primary {
+        background-color: var(--primary-accent) !important;
+        color: #ffffff !important;
+    }
+
+    .btn-primary:hover {
+        background-color: #d97706 !important;
+    }
+
+    .btn-cyan {
+        background-color: var(--brand-mid) !important;
+        color: #ffffff !important;
+    }
+
+    .btn-cyan:hover {
+        background-color: #0f766e !important;
+    }
+
+    .btn-logout {
+        background-color: var(--danger-alert) !important;
+        color: #ffffff !important;
+    }
+
+    .btn-logout:hover {
+        background-color: #be123c !important;
+    }
+
+    .pill-bidang {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        border-radius: 0.75rem;
+        padding: 0.55rem 0.8rem;
+        font-size: 0.7rem;
+        font-weight: 700;
+        line-height: 1;
+        transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .pill-bidang-active {
+        border: 1px solid #99f6e4 !important;
+        background-color: #f0fdfa !important;
+        color: #0f766e !important;
+        box-shadow: 0 2px 5px rgba(13, 148, 136, 0.08);
+    }
+
+    .pill-bidang-inactive {
+        border: 1px solid #e2e8f0 !important;
+        background-color: #ffffff !important;
+        color: #64748b !important;
+    }
+
+    .pill-bidang-inactive:hover {
+        border-color: #99f6e4 !important;
+        background-color: #f8fffd !important;
+        color: #0f766e !important;
+    }
+
+    .dark .pill-bidang-active {
+        border-color: #134e4a !important;
+        background-color: rgba(19, 78, 74, 0.45) !important;
+        color: #99f6e4 !important;
+    }
+
+    .dark .pill-bidang-inactive {
+        border-color: #334155 !important;
+        background-color: #0f172a !important;
+        color: #cbd5e1 !important;
+    }
+
+    .dark .pill-bidang-inactive:hover {
+        border-color: #0d9488 !important;
+        background-color: #172554 !important;
+        color: #99f6e4 !important;
+    }
+}
+
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+    line-height: 1;
+}
+
+.dark input[type="text"],
+.dark input[type="search"],
+.dark input[type="password"],
+.dark input[type="email"],
+.dark input[type="number"],
+.dark select,
+.dark textarea {
+    background-color: #0f172a !important;
+    border-color: #334155 !important;
+    color: #f8fafc !important;
+}
+
+.dark select option {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: #64748b !important;
+}
+
+.dark label {
+    color: #e2e8f0 !important;
+}

@@ -1,0 +1,75 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "plugin": ["./.opencode/plugins/ponytail.mjs"],
+    "skills": {
+        "paths": [".opencode/skills"]
+    },
+    "provider": {
+        "limitrouter": {
+            "npm": "@ai-sdk/openai-compatible",
+            "name": "LimitRouter",
+            "options": {
+                "baseURL": "https://limitrouter.com/v1",
+                "apiKey": "sk-lr-390287beca39029adde00734ebe8e8051fed3e9df926ed0c"
+            },
+            "models": {
+                "qwen3.7-plus": { "name": "qwen3.7-plus" },
+                "qwen3.8-max": { "name": "qwen3.8-max" },
+                "claude-opus-4-6": { "name": "claude-opus-4-6" },
+                "claude-opus-4.7": { "name": "claude-opus-4.7" },
+                "claude-opus-4.8": { "name": "claude-opus-4.8" },
+                "claude-opus-5": { "name": "claude-opus-5" },
+                "claude-sonnet-4-6": { "name": "claude-sonnet-4-6" },
+                "deepseek-v3.2": { "name": "deepseek-v3.2" },
+                "deepseek-v4-flash": { "name": "deepseek-v4-flash" },
+                "deepseek-v4-flash-0731": { "name": "deepseek-v4-flash-0731" },
+                "deepseek-v4-flash-0731-prio": {
+                    "name": "deepseek-v4-flash-0731-prio"
+                },
+                "deepseek-v4-flash-vision-exp": {
+                    "name": "deepseek-v4-flash-vision-exp"
+                },
+                "deepseek-v4-pro": { "name": "deepseek-v4-pro" },
+                "deepseek-v4-pro-0813": { "name": "deepseek-v4-pro-0813" },
+                "deepseek-v4-pro-prio": { "name": "deepseek-v4-pro-prio" },
+                "glm-5.1": { "name": "glm-5.1" },
+                "glm-5.2": { "name": "glm-5.2" },
+                "glm-5.2-fast": { "name": "glm-5.2-fast" },
+                "glm-5.2-prio": { "name": "glm-5.2-prio" },
+                "glm-5.3": { "name": "glm-5.3" },
+                "glm-5.3-flash": { "name": "glm-5.3-flash" },
+                "gemini-3.1-pro": { "name": "gemini-3.1-pro" },
+                "gemini-3.5-flash": { "name": "gemini-3.5-flash" },
+                "gemini-3.6-flash": { "name": "gemini-3.6-flash" },
+                "gemini-3.7-flash": { "name": "gemini-3.7-flash" },
+                "gemma-4-31B-it": { "name": "gemma-4-31B-it" },
+                "claude-haiku-4.5": { "name": "claude-haiku-4.5" },
+                "claude-sonnet-4.5": { "name": "claude-sonnet-4.5" },
+                "claude-sonnet-5": { "name": "claude-sonnet-5" },
+                "glm-5": { "name": "glm-5" },
+                "qwen3-coder-next": { "name": "qwen3-coder-next" },
+                "minimax-m3": { "name": "minimax-m3" },
+                "kimi-k2.7-code": { "name": "kimi-k2.7-code" },
+                "kimi-k2.7-code-fast": { "name": "kimi-k2.7-code-fast" },
+                "kimi-k2.7-code-prio": { "name": "kimi-k2.7-code-prio" },
+                "kimi-k3": { "name": "kimi-k3" },
+                "kimi-k3-fast": { "name": "kimi-k3-fast" },
+                "kimi-k3-prio": { "name": "kimi-k3-prio" },
+                "gpt-5.4": { "name": "gpt-5.4" },
+                "gpt-5.4-mini": { "name": "gpt-5.4-mini" },
+                "gpt-5.4-review": { "name": "gpt-5.4-review" },
+                "gpt-5.5": { "name": "gpt-5.5" },
+                "gpt-5.5-review": { "name": "gpt-5.5-review" },
+                "gpt-5.6-luna": { "name": "gpt-5.6-luna" },
+                "gpt-5.6-sol": { "name": "gpt-5.6-sol" },
+                "gpt-5.6-terra": { "name": "gpt-5.6-terra" },
+                "gpt-oss-120b": { "name": "gpt-oss-120b" },
+                "grok-4.20": { "name": "grok-4.20" },
+                "grok-4.3": { "name": "grok-4.3" },
+                "grok-4.5": { "name": "grok-4.5" },
+                "grok-4.6": { "name": "grok-4.6" },
+                "ali": { "name": "ali" }
+            }
+        }
+    }
+}
